@@ -2,8 +2,7 @@
 
 A Minecraft bot for **Windows** that learns by watching you. You play for a while and it records your screen, keys and mouse. Then it trains a neural network on that recording and plays by itself.
 
-<!-- Add a screenshot or GIF here once you have one: -->
-<!-- ![Main window](docs/main-window.png) -->
+![Main window](docs/main-window.jpg)
 
 ## Features
 
@@ -28,8 +27,8 @@ A Minecraft bot for **Windows** that learns by watching you. You play for a whil
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/kabab0048-del/minecraft-bot.git
+cd minecraft-bot
 pip install -r requirements.txt
 ```
 
