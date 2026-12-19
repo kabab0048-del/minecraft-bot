@@ -1,0 +1,6 @@
+numpy
+mss
+psutil
+pydirectinput
+pywin32
+torch
