@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Your own recordings and trained models (can be very large)
+data/
+models/
+model.pt
