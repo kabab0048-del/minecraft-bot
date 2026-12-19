@@ -2,7 +2,11 @@
 
 A Minecraft bot for **Windows** that learns by watching you. You play for a while and it records your screen, keys and mouse. Then it trains a neural network on that recording and plays by itself.
 
+## Screenshots
+
 ![Main window](docs/main-window.jpg)
+
+![Bot playing Minecraft](docs/bot-playing.jpg)
 
 ## Features
 
