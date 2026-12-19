@@ -75,4 +75,4 @@ This is a hobby project. Use it only in single-player worlds or on servers where
 
 ## License
 
-Choose a license when you create the repository (MIT is a common choice).
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
